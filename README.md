@@ -31,11 +31,13 @@
 | :--- | :---: | :--- | :---: |
 | **Loki** 🕷 | 2026 ~ | 보행 6개 + 집게 2개, 다리 8개로 걷고 4점으로 물건을 집어 옮기는 다족 보행 로봇 · **1인 개발 · 설계·하드웨어·펌웨어** | 📄 [소개](https://github.com/gttfg/Loki_Project) · 💻 [코드](https://github.com/gttfg/Loki_Project) · 📝 [기록](https://velog.io/@gttfg18210/posts) |
 | **Smart Delivery Box** 📦 | 2026 ~ | 배달 중 기울기·충격을 감지하고 받침대 자세를 보정하며 운행 기록을 확인하는 스마트 배달 박스 · **1인 개발 · 하드웨어 제어·웹 대시보드** | 📄 [소개](https://github.com/gttfg/Smart_Delivery) · 💻 [코드](https://github.com/gttfg/Smart_Delivery) |
-| **의료기기 포장 적합성 검사** | 2026 ~ | 비전 AI와 OCR로 구성품·라벨·UDI를 검사하는 웹 MVP · **충청권 특화산업 연계 ICT 현장적용 프로젝트 · 3인 팀** | 📄 [소개](https://github.com/field-dev-team) · 🔒 |
+| **의료기기 포장 적합성 검사** | 2026 ~ | 비전 AI와 OCR로 구성품·라벨·UDI를 검사하는 웹 MVP · 충청권 특화산업 연계 ICT 현장적용 프로젝트 · **3인 팀 · Backend (API·DB·포장기준 데이터)** | 📄 [소개](https://github.com/field-dev-team) · 🔒 |
 
 ---
 
 ## 💻 Selected Development Projects
+
+> 📄 소개 = 프로젝트 개요와 내 역할 · 💻 코드 = 공개 저장소 · 📝 기록 = 개발일지 · 🔒 = 코드 비공개
 
 | Project | Period | 소개 · 내 역할 | Links |
 | :--- | :---: | :--- | :---: |
