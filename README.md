@@ -8,6 +8,7 @@
     <div align= "center">
     <h2> 🧑‍💻 Contact me </h2> <br> 
     <div align= "center"> <a href="mailto:chan156403@gmail.com"> <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:chan156403@gmail.com"> </a>
+          <a href="https://velog.io/@gttfg18210/posts"> <img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"> </a>
           </div>  
     </div>
     <div align= "center"> 
@@ -22,14 +23,33 @@
 
 
 
+## 🚧 In Progress
+
+> 📄 소개 = 프로젝트 개요와 내 역할 · 💻 코드 = 공개 저장소 · 📝 기록 = 개발일지 · 🔒 = 코드 비공개
+
+| Project | Period | 소개 · 내 역할 | Links |
+| :--- | :---: | :--- | :---: |
+| **Loki** 🕷 | 2026 ~ | 보행 6개 + 집게 2개, 다리 8개로 걷고 4점으로 물건을 집어 옮기는 다족 보행 로봇 · **1인 개발 · 설계·하드웨어·펌웨어** | 📄 [소개](https://github.com/gttfg/Loki_Project) · 💻 [코드](https://github.com/gttfg/Loki_Project) · 📝 [기록](https://velog.io/@gttfg18210/posts) |
+| **Smart Delivery Box** 📦 | 2026 ~ | 배달 중 기울기·충격을 감지하고 받침대 자세를 보정하며 운행 기록을 확인하는 스마트 배달 박스 · **1인 개발 · 하드웨어 제어·웹 대시보드** | 📄 [소개](https://github.com/gttfg/Smart_Delivery) · 💻 [코드](https://github.com/gttfg/Smart_Delivery) |
+| **의료기기 포장 적합성 검사** | 2026 ~ | 비전 AI와 OCR로 구성품·라벨·UDI를 검사하는 웹 MVP · **충청권 특화산업 연계 ICT 현장적용 프로젝트 · 3인 팀** | 📄 [소개](https://github.com/field-dev-team) · 🔒 |
+
+---
+
 ## 💻 Selected Development Projects
 
-| Project | Period | Description | Link |
+| Project | Period | 소개 · 내 역할 | Links |
 | :--- | :---: | :--- | :---: |
-| **Smart Delivery Box** | 2026 | 배달 중 기울기와 충격을 감지하고 운행 기록을 확인하는 스마트 배달 박스 (개발 중) | [Details](https://github.com/gttfg/Smart_Delivery) |
-| **BarSense** 🏆 | 2026 | 바벨의 기울기와 반복 횟수를 확인하고 운동 기록을 관리하는 스마트 바 센서와 모바일 앱<br>**역할:** 하드웨어 구축 · 소프트웨어 개발 | [Details](https://github.com/Soft-Balance/.github/blob/main/barsense/detail-barsense.md) |
-| **의료기기 포장 적합성 검사** | 2026 | 충청권 특화산업 연계 ICT 현장적용 프로젝트 · 비전 AI와 OCR로 구성품·라벨·UDI를 검사하는 웹 MVP (개발 중) | [Details](https://github.com/field-dev-team) |
-| **K-Fitness** | 2023 | 교내 헬스장과 운동 정보를 제공하는 웹 서비스 | [Details](https://github.com/Soft-Balance/K-Fitness) |
+| **BarSense** 🏆 | 2026 | 바벨에 붙인 센서로 기울기·반복 횟수를 재고 운동 기록을 관리하는 센서·모바일 앱 · **하드웨어 구축 · 소프트웨어 개발 · 창업경진대회 우수상** | 📄 [소개](https://github.com/Soft-Balance/.github/blob/main/barsense/detail-barsense.md) · 🔒 |
+
+<details>
+<summary><b>Other Development Projects</b></summary>
+<br>
+
+| Project | Period | 소개 · 내 역할 | Links |
+| :--- | :---: | :--- | :---: |
+| **K-Fitness** | 2023 | 교내 헬스장과 운동 정보를 제공하는 웹 서비스 | 💻 [코드](https://github.com/Soft-Balance/K-Fitness) |
+
+</details>
 
 ---
 
