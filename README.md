@@ -24,7 +24,7 @@
 
 ---
 
-## 🚧 In Progress
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E6E7F4&height=50&text=%F0%9F%9A%A7%20In%20Progress&fontSize=26&fontColor=3f4188&fontAlignY=60" alt="🚧 In Progress" width="100%" />
 
 > 📄 소개 = 프로젝트 개요와 내 역할 · 💻 코드 = 공개 저장소 · 📝 기록 = 개발일지 · 🔒 = 코드 비공개
 
@@ -36,7 +36,7 @@
 
 ---
 
-## 💻 Selected Development Projects
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E6E7F4&height=50&text=%F0%9F%92%BB%20Selected%20Development%20Projects&fontSize=26&fontColor=3f4188&fontAlignY=60" alt="💻 Selected Development Projects" width="100%" />
 
 > 📄 소개 = 프로젝트 개요와 내 역할 · 💻 코드 = 공개 저장소 · 📝 기록 = 개발일지 · 🔒 = 코드 비공개
 
@@ -56,19 +56,19 @@
 
 ---
 
-## 🏆 Awards
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E6E7F4&height=50&text=%F0%9F%8F%86%20Awards&fontSize=26&fontColor=3f4188&fontAlignY=60" alt="🏆 Awards" width="100%" />
 
 * **우수상** — 상명대학교 창업경진대회 *(BarSense)* `2026` · [Project](https://github.com/Soft-Balance/.github/blob/main/barsense/detail-barsense.md)
 
 ---
 
-## 🎓 Experience
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E6E7F4&height=50&text=%F0%9F%8E%93%20Experience&fontSize=26&fontColor=3f4188&fontAlignY=60" alt="🎓 Experience" width="100%" />
 
 ### Sangmyung University — Department of Software
 `2023.03 — Present`
 
 ---
 
-## 📜 Certifications & Learning
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E6E7F4&height=50&text=%F0%9F%93%9C%20Certifications%20%26amp%3B%20Learning&fontSize=26&fontColor=3f4188&fontAlignY=60" alt="📜 Certifications &amp; Learning" width="100%" />
 
 * **SQLD** — Database `2026.04`
