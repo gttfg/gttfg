@@ -28,11 +28,32 @@
 
 > 📄 소개 = 프로젝트 개요와 내 역할 · 💻 코드 = 공개 저장소 · 📝 기록 = 개발일지 · 🔒 = 코드 비공개
 
-| Project | Period | 소개 · 내 역할 | Links |
-| :--- | :---: | :--- | :---: |
-| **Loki** 🕷 | 2026 ~ | <details><summary><b>1인 개발 · 설계·하드웨어·펌웨어</b></summary>보행 6개 + 집게 2개, 다리 8개로 걷고 4점으로 물건을 집어 옮기는 다족 보행 로봇</details> | [📄](https://github.com/gttfg/Loki_Project) [💻](https://github.com/gttfg/Loki_Project) [📝](https://velog.io/@gttfg18210/posts) |
-| **Smart Delivery Box** 📦 | 2026 ~ | <details><summary><b>1인 개발 · 하드웨어 제어·웹 대시보드</b></summary>배달 중 기울기·충격을 감지하고 받침대 자세를 보정하며 운행 기록을 확인하는 스마트 배달 박스</details> | [📄](https://github.com/gttfg/Smart_Delivery) [💻](https://github.com/gttfg/Smart_Delivery) |
-| **의료기기 포장 적합성 검사** | 2026 ~ | <details><summary><b>3인 팀 · Backend (API·DB·포장기준 데이터)</b></summary>비전 AI와 OCR로 구성품·라벨·UDI를 검사하는 웹 MVP · 충청권 특화산업 연계 ICT 현장적용 프로젝트</details> | [📄](https://github.com/field-dev-team) 🔒 |
+<table>
+  <tr>
+    <th width="220" align="left">Project</th>
+    <th width="90" align="center">Period</th>
+    <th width="420" align="left">소개 · 내 역할</th>
+    <th width="110" align="center">Links</th>
+  </tr>
+  <tr>
+    <td><b>Loki</b> 🕷</td>
+    <td align="center" nowrap>2026 ~</td>
+    <td><details><summary><b>1인 개발 · 설계·하드웨어·펌웨어</b></summary>보행 6개 + 집게 2개, 다리 8개로 걷고 4점으로 물건을 집어 옮기는 다족 보행 로봇</details></td>
+    <td align="center" nowrap><a href="https://github.com/gttfg/Loki_Project">📄</a>&nbsp;<a href="https://github.com/gttfg/Loki_Project">💻</a>&nbsp;<a href="https://velog.io/@gttfg18210/posts">📝</a></td>
+  </tr>
+  <tr>
+    <td><b>Smart Delivery Box</b> 📦</td>
+    <td align="center" nowrap>2026 ~</td>
+    <td><details><summary><b>1인 개발 · 하드웨어 제어·웹 대시보드</b></summary>배달 중 기울기·충격을 감지하고 받침대 자세를 보정하며 운행 기록을 확인하는 스마트 배달 박스</details></td>
+    <td align="center" nowrap><a href="https://github.com/gttfg/Smart_Delivery">📄</a>&nbsp;<a href="https://github.com/gttfg/Smart_Delivery">💻</a></td>
+  </tr>
+  <tr>
+    <td><b>의료기기 포장 적합성 검사</b></td>
+    <td align="center" nowrap>2026 ~</td>
+    <td><details><summary><b>3인 팀 · Backend (API·DB·포장기준 데이터)</b></summary>비전 AI와 OCR로 구성품·라벨·UDI를 검사하는 웹 MVP · 충청권 특화산업 연계 ICT 현장적용 프로젝트</details></td>
+    <td align="center" nowrap><a href="https://github.com/field-dev-team">📄</a>&nbsp;🔒</td>
+  </tr>
+</table>
 
 ---
 
@@ -40,17 +61,39 @@
 
 > 📄 소개 = 프로젝트 개요와 내 역할 · 💻 코드 = 공개 저장소 · 📝 기록 = 개발일지 · 🔒 = 코드 비공개
 
-| Project | Period | 소개 · 내 역할 | Links |
-| :--- | :---: | :--- | :---: |
-| **BarSense** 🏆 | 2026 | <details><summary><b>하드웨어 구축 · 소프트웨어 개발 · 창업경진대회 우수상</b></summary>바벨에 붙인 센서로 기울기·반복 횟수를 재고 운동 기록을 관리하는 센서·모바일 앱</details> | [📄](https://github.com/Soft-Balance/.github/blob/main/barsense/detail-barsense.md) 🔒 |
+<table>
+  <tr>
+    <th width="220" align="left">Project</th>
+    <th width="90" align="center">Period</th>
+    <th width="420" align="left">소개 · 내 역할</th>
+    <th width="110" align="center">Links</th>
+  </tr>
+  <tr>
+    <td><b>BarSense</b> 🏆</td>
+    <td align="center" nowrap>2026</td>
+    <td><details><summary><b>하드웨어 구축 · 소프트웨어 개발 · 창업경진대회 우수상</b></summary>바벨에 붙인 센서로 기울기·반복 횟수를 재고 운동 기록을 관리하는 센서·모바일 앱</details></td>
+    <td align="center" nowrap><a href="https://github.com/Soft-Balance/.github/blob/main/barsense/detail-barsense.md">📄</a>&nbsp;🔒</td>
+  </tr>
+</table>
 
 <details>
 <summary><b>Other Development Projects</b></summary>
 <br>
 
-| Project | Period | 소개 · 내 역할 | Links |
-| :--- | :---: | :--- | :---: |
-| **K-Fitness** | 2023 | 교내 헬스장과 운동 정보를 제공하는 웹 서비스 | [💻](https://github.com/Soft-Balance/K-Fitness) |
+<table>
+  <tr>
+    <th width="220" align="left">Project</th>
+    <th width="90" align="center">Period</th>
+    <th width="420" align="left">소개 · 내 역할</th>
+    <th width="110" align="center">Links</th>
+  </tr>
+  <tr>
+    <td><b>K-Fitness</b></td>
+    <td align="center" nowrap>2023</td>
+    <td>교내 헬스장과 운동 정보를 제공하는 웹 서비스</td>
+    <td align="center" nowrap><a href="https://github.com/Soft-Balance/K-Fitness">💻</a></td>
+  </tr>
+</table>
 
 </details>
 
