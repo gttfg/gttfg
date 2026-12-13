@@ -89,7 +89,7 @@
   </tr>
   <tr>
     <td><b>K-Fitness</b></td>
-    <td align="center" nowrap>2023</td>
+    <td align="center" nowrap>2023.09<br>~ 2023.12</td>
     <td>교내 헬스장과 운동 정보를 제공하는 웹 서비스</td>
     <td align="center" nowrap><a href="https://github.com/Soft-Balance/K-Fitness">💻</a></td>
   </tr>
