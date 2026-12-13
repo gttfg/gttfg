@@ -37,20 +37,14 @@
   </tr>
   <tr>
     <td><b>Loki</b> 🕷</td>
-    <td align="center" nowrap>2026 ~</td>
-    <td><details><summary><b>1인 개발 · 설계·하드웨어·펌웨어</b></summary>보행 6개 + 집게 2개, 다리 8개로 걷고 4점으로 물건을 집어 옮기는 다족 보행 로봇</details></td>
+    <td align="center" nowrap>2026.12 ~</td>
+    <td><details><summary>8개 다리로 걷고 물건을 집어 옮기는 보행 로봇</summary><br><b>내 역할</b> · 1인 개발 · 설계·하드웨어·펌웨어<br><br>다리 8개를 4개씩 교대로 딛으며 걷고, 앞다리 2개와 위 다리 2개로 물체를 4점으로 집어 운반하는 8족 보행 로봇. ESP32와 PCA9685로 서보 24개를 제어하고, ToF·압력센서로 물체를 찾아 쥐는 힘을 확인하며, Wi-Fi 웹 화면으로 조작합니다.</details></td>
     <td align="center" nowrap><a href="https://github.com/gttfg/Loki_Project">📄</a>&nbsp;<a href="https://github.com/gttfg/Loki_Project">💻</a>&nbsp;<a href="https://velog.io/@gttfg18210/posts">📝</a></td>
   </tr>
   <tr>
-    <td><b>Smart Delivery Box</b> 📦</td>
-    <td align="center" nowrap>2026 ~</td>
-    <td><details><summary><b>1인 개발 · 하드웨어 제어·웹 대시보드</b></summary>배달 중 기울기·충격을 감지하고 받침대 자세를 보정하며 운행 기록을 확인하는 스마트 배달 박스</details></td>
-    <td align="center" nowrap><a href="https://github.com/gttfg/Smart_Delivery">📄</a>&nbsp;<a href="https://github.com/gttfg/Smart_Delivery">💻</a></td>
-  </tr>
-  <tr>
     <td><b>의료기기 포장 적합성 검사</b></td>
-    <td align="center" nowrap>2026 ~</td>
-    <td><details><summary><b>3인 팀 · Backend (API·DB·포장기준 데이터)</b></summary>비전 AI와 OCR로 구성품·라벨·UDI를 검사하는 웹 MVP · 충청권 특화산업 연계 ICT 현장적용 프로젝트</details></td>
+    <td align="center" nowrap>2026.11 ~</td>
+    <td><details><summary>의료기기 포장 상태를 자동으로 검사하는 웹 서비스</summary><br><b>내 역할</b> · 3인 팀 · Backend (API·DB·포장기준 데이터)<br><br>비전 AI와 OCR로 포장 안의 구성품·라벨·UDI가 기준에 맞는지 검사하는 웹 MVP. 충청권 특화산업 연계 ICT 현장적용 프로젝트로 진행하고 있습니다.</details></td>
     <td align="center" nowrap><a href="https://github.com/field-dev-team">📄</a>&nbsp;🔒</td>
   </tr>
 </table>
@@ -71,8 +65,14 @@
   <tr>
     <td><b>BarSense</b> 🏆</td>
     <td align="center" nowrap>2026</td>
-    <td><details><summary><b>하드웨어 구축 · 소프트웨어 개발 · 창업경진대회 우수상</b></summary>바벨에 붙인 센서로 기울기·반복 횟수를 재고 운동 기록을 관리하는 센서·모바일 앱</details></td>
+    <td><details><summary>바벨 기울기와 반복 횟수를 재는 운동 기록 센서·앱</summary><br><b>내 역할</b> · 하드웨어 구축 · 소프트웨어 개발<br><br>바벨에 붙인 센서로 봉의 기울기와 반복 횟수를 측정하고, 세트·휴식·운동 기록을 모바일 앱에서 관리합니다. 상명대학교 창업경진대회 우수상을 받았고, SMIRP 학술대회에서 포스터 발표를 했습니다.</details></td>
     <td align="center" nowrap><a href="https://github.com/Soft-Balance/.github/blob/main/barsense/detail-barsense.md">📄</a>&nbsp;🔒</td>
+  </tr>
+  <tr>
+    <td><b>Smart Delivery Box</b> 📦</td>
+    <td align="center" nowrap>2026.11<br>~ 2026.12</td>
+    <td><details><summary>배달 중 음식물 쏠림을 줄이는 스마트 배달 박스</summary><br><b>내 역할</b> · 1인 개발 · 하드웨어 제어·웹 대시보드<br><br>MPU-6050 2개로 박스와 받침대의 자세를 따로 재고, MG996R 서보 2개로 된 2축 짐벌로 받침대를 수평으로 보정합니다. 기울기·충격을 기록해 BLE 웹 대시보드와 LED로 보여 주는 모빌리티 입문 설계 과제입니다.</details></td>
+    <td align="center" nowrap><a href="https://github.com/gttfg/Smart_Delivery">📄</a>&nbsp;<a href="https://github.com/gttfg/Smart_Delivery">💻</a></td>
   </tr>
 </table>
 
