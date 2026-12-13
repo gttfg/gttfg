@@ -64,7 +64,7 @@
   </tr>
   <tr>
     <td><b>BarSense</b> 🏆</td>
-    <td align="center" nowrap>2026</td>
+    <td align="center" nowrap>2026.09<br>~ 2026.11</td>
     <td><details><summary>바벨 기울기와 반복 횟수를 재는 운동 기록 센서·앱</summary><br><b>내 역할</b> · 하드웨어 구축 · 소프트웨어 개발<br><br>바벨에 붙인 센서로 봉의 기울기와 반복 횟수를 측정하고, 세트·휴식·운동 기록을 모바일 앱에서 관리합니다. 상명대학교 창업경진대회 우수상을 받았고, SMIRP 학술대회에서 포스터 발표를 했습니다.</details></td>
     <td align="center" nowrap><a href="https://github.com/Soft-Balance/.github/blob/main/barsense/detail-barsense.md">📄</a>&nbsp;🔒</td>
   </tr>
